@@ -11,3 +11,12 @@ Q3. <img width="293" height="453" alt="image" src="https://github.com/user-attac
 <img width="307" height="454" alt="image" src="https://github.com/user-attachments/assets/b05b226e-b2db-407a-8965-d0bf8ab66bad" />
 
 
+
+
+
+Q6.  <img width="242" height="431" alt="image" src="https://github.com/user-attachments/assets/cb485809-4cb5-4d42-922f-5938be22be6b" />
+
+Q7. <img width="305" height="448" alt="image" src="https://github.com/user-attachments/assets/3de4f949-c645-46eb-a010-1ca2090c7977" />
+<img width="251" height="403" alt="image" src="https://github.com/user-attachments/assets/bc814084-8a1c-42a6-b7ad-37a07e8091bf" />
+
+
